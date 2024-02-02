@@ -1,2 +1,2 @@
 # Pinteract Database Schema
-![Pinteract](https://github.com/aznguymp4/Pinteract/assets/48527495/1945800d-40d7-422e-93ae-b8c3a3ab7ed3)
+![Pinteract (1)](https://github.com/aznguymp4/Pinteract/assets/48527495/4c543002-893b-4ba7-a5a6-981ce78fa91c)
